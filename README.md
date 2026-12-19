@@ -1,6 +1,7 @@
 # signal
 
-Implementasi Signal protocol dalam bahasa Goose, diekstrak dari
+Implementasi Signal protocol dalam bahasa
+[Goose](https://github.com/aardappel/goose), diekstrak dari
 [goose-wa](https://github.com/jochris/goose-wa) jadi library mandiri.
 Namespace-nya `signal`, tanpa dependensi transport WhatsApp: yang
 tinggal murni kriptografi, sesi, sender key, prekey bundle, dan store.
